@@ -1,0 +1,9 @@
+Horodynets/
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+*.log
+*.tmp
+language_list.txt
+steve_jobs_fr.txt
